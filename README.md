@@ -43,7 +43,7 @@ NoteFlow is a Python-based notes management application designed to help users c
 
 - **Backend:** Python
 - **Database:** SQLite
-- **Frontend:** [Add your actual frontend technologies]
+- **Frontend:** Html,Css,JavaScript
 
 ## 📂 Project Structure
 
