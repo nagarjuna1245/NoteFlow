@@ -6,6 +6,14 @@ NoteFlow is a Python-based notes management application designed to help users c
 
  NoteFlow Live Link : [https://noteflow-flax.vercel.app/](https://noteflow-flax.vercel.app/)
 
+
+## 📸 Application Screenshots
+
+### 1. NoteFlow Dashboard
+![NoteFlow Dashboard](screenshots/noteflow-dashboard.webp)
+
+### 2. Create New Note
+![Create New Note](screenshots/noteflow-create-note.webp)
 ## 🚀 Features
 
 - Create and save notes
