@@ -2,6 +2,14 @@
 
 NoteFlow is a Python-based notes management application designed to help users create, organize, manage, and access their notes easily.
 
+## 📸 Application Screenshots
+
+### 1. NoteFlow Dashboard
+![NoteFlow Dashboard](Screenshots/Screenshot 2026-12-04 124950.png)
+
+### 2. Create New Note
+![Create New Note](Screenshots/Screenshot 2026-12-04 125003.png)
+
 ## 🚀 Features
 
 - Create and save notes
